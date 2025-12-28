@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+  <head>
+    <meta charset="utf-8">
+    <title></title>
+  </head>
+  <body>
+    <div class="question">
+      <h1>Вопрос 1</h1>
+      <input type="radio" id="q1o1" value="1" name = "answer1"> <label for="q1o1">Ответ 1</label>
+      <input type="radio" id="q1o2" value="2" name = "answer1"> <label for="q1o2">Ответ 2</label>
+      <input type="radio" id="q1o3" value="3" name = "answer1"> <label for="q1o3">Ответ 3</label>
+      <input type="radio" id="q1o4" value="4" name = "answer1"> <label for="q1o4">Ответ 4</label>
+    </div>
+    <button onclick="checkAnswers()">Проврить</button>
+    <script type="text/javascript">
+      function checkAnswers() {
+        let rightAnswers = [1];
+        let q1 = document.getElementsByName('answer1');
+        for (let i = 0; i < q1.length; i++) {
+          if (q1[i].checked==true && q1[i].value == rightAnswers[0]){
+            alert("правильный ответ")
+          }
+        }
+      }
+    </script>
+  </body>
+</html>
